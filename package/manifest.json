@@ -1,0 +1,18 @@
+{
+  "manifest_version": 1,
+  "type": "payment-gateway",
+  "id": "securepayapi",
+  "name": "securepayAPI",
+  "version": "1.0.0",
+  "description": "Card payments, Apple Pay and Google Pay on FOSSBilling invoices through securepayAPI. The card form is an iframe served by securepayAPI, so card numbers never reach your server. Payments are taken in USD.",
+  "author": {
+    "name": "securepayAPI",
+    "url": "https://securepayapi.com"
+  },
+  "license": "MIT",
+  "homepage_url": "https://doc.securepayapi.com",
+  "requires": {
+    "fossbilling": ">=0.8.9",
+    "php": ">=8.3"
+  }
+}
